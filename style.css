@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.weather-container{
+    width:350px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(15px);
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1{
+    margin-bottom:20px;
+    color:#fff;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    margin-bottom:15px;
+    font-size:16px;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#007BFF;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:#0056b3;
+}
+
+#weather-result{
+    margin-top:20px;
+    color:white;
+}
+
+#weather-result p{
+    margin:8px 0;
+    font-size:18px;
+}
+#weather-icon{
+    width:100px;
+    height:100px;
+    margin:10px 0;
+}
+#location-btn{
+    margin-top:10px;
+}
+.dark-mode{
+    background: linear-gradient(135deg,#141E30,#243B55);
+}
+
+.dark-mode .weather-container{
+    background: rgba(0,0,0,0.4);
+}
+
+#theme-btn{
+    margin-bottom:15px;
+}
+#loading{
+    color:white;
+    font-size:18px;
+    margin-top:15px;
+    font-weight:bold;
+}
+@media (max-width: 600px) {
+
+    .weather-container{
+        width:90%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    input,
+    button{
+        font-size:16px;
+        padding:10px;
+    }
+
+    #weather-result p{
+        font-size:16px;
+    }
+
+    #weather-icon{
+        width:80px;
+        height:80px;
+    }
+
+}
+.forecast-container{
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    margin-top:20px;
+    padding-bottom:10px;
+}
+
+.forecast-card{
+    min-width:110px;
+    background:rgba(255,255,255,0.2);
+    border-radius:12px;
+    padding:10px;
+    text-align:center;
+    color:white;
+}
+
+.forecast-card img{
+    width:60px;
+    height:60px;
+}
